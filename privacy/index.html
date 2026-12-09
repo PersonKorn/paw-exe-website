@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Draft privacy notice for PAW.EXE, including Discord data, optional integrations and this website.">
+  <meta name="theme-color" content="#101410">
+  <title>Privacy Policy | PAW.EXE</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../">PAW<span>.EXE</span></a>
+      <nav aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../terms/">Terms</a>
+        <a href="../privacy/" aria-current="page">Privacy</a>
+        <a href="../contact/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <article class="document">
+      <header class="page-heading">
+        <h1>Privacy Policy</h1>
+        <p class="notice">Draft for owner review. Deployment settings and retention periods require confirmation.</p>
+      </header>
+      <section>
+        <h2>This website</h2>
+        <p>These static pages use no PAW.EXE forms, accounts, cookies, or analytics. GitHub Pages logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for GitHub’s practices.</p>
+      </section>
+      <section>
+        <h2>What the Discord bot processes</h2>
+        <ul>
+          <li><strong>Onboarding.</strong> Discord member, server, channel, and role identifiers, membership and role records, and rules acceptance. PAW.EXE uses these records to manage access and restore or verify roles where configured.</li>
+          <li><strong>Moderation and logging.</strong> Moderation actions, case details and notes, and configured server event metadata. Authorized staff can use these records to administer the community and review actions.</li>
+          <li><strong>Optional message content.</strong> Message content logging is off by default. When explicitly enabled with the necessary Discord permissions and database settings, the bot can store cached server message content in PostgreSQL. The bot does not read direct messages.</li>
+          <li><strong>Creator announcements.</strong> For configured providers, the bot stores the provider, creator account reference, destination channel, and delivery history. It uses public content metadata such as titles and links to post announcements in Discord. Automatic TikTok access would require platform approval and creator authorization. If enabled, it would use the authorized creator’s basic profile and public video list. The bot documentation describes encryption for rotated TikTok refresh tokens stored by the bot.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Where records go</h2>
+        <p>Bot records are stored in PostgreSQL. Depending on configuration, operational or event metadata may also appear in hosting logs or designated Discord log channels. If enabled, the private dashboard receives server, channel, and role information and operational job records for bot management. Configured creator providers receive API requests to look up relevant accounts or content.</p>
+      </section>
+      <section>
+        <h2>Retention</h2>
+        <p>The bot documentation gives a seven-day default for optional stored message content, configurable from one to 30 days. Departed-member history is retained by default unless the operator configures pruning. Active retention settings and schedules for other records, logs, dashboard data, and backups are pending owner confirmation.</p>
+      </section>
+      <section>
+        <h2>Access, correction, and deletion</h2>
+        <p>See <a href="../contact/#data-requests">data requests</a> for instructions on asking about information PAW.EXE holds about you or requesting a correction or deletion.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-name">PAW.EXE <span>Paw Society</span></span>
+      <nav aria-label="Site information">
+        <a href="../terms/">Terms of Service</a>
+        <a href="../privacy/" aria-current="page">Privacy Policy</a>
+        <a href="../contact/">Contact &amp; support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
